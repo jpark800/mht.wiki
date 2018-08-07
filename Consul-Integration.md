@@ -44,23 +44,12 @@ Port |     trigger's port
     
     Host level health check is added/removed when mashling consul CLI command is executed. Consul agent's health check definition at host level is described at [https://www.consul.io/intro/getting-started/checks.html](https://www.consul.io/intro/getting-started/checks.html). The endpoint /v1/agent/check/register is invoked with the following definition:
     
-    Consul health check definition
+Consul health check definition | Value
+:-----------|:--------------  
+Name | ping
+script | ping -c1 google.com >/dev/null
+interval | 30s
     
-    Value
-    
-    Name
-    
-    ping
-    
-    script
-    
-        ping -c1 google.com >/dev/null
-    
-    interval
-    
-    30s
-    
-
 *   **Other design considerations**  
       
     *   Auto registration by the gateway runtime binary can be enabled by augmenting the gateway configuration with Consul endpoint configuration. This can be considered for the gateway V2.
