@@ -23,7 +23,7 @@ The key runtime component of Consul is an agent. An agent is the long running da
     
 Mashling CLI publish command is augmented to support consul integration in addition to the publish-to-mashery feature as follows:
     
-    mashling publish -a -consul <address:port> -s <token> -d <folder> -f <gateway_json>
+mashling publish -a -consul <address:port> -s <token> -d <folder> -f <gateway_json>
     
     -a => registers the mashling services to Consul.  
     -r => removes the mashling services from Consul  
@@ -53,7 +53,7 @@ interval | 30s
     
 **Other design considerations**  
       
-    *   Auto registration by the gateway runtime binary can be enabled by augmenting the gateway configuration with Consul endpoint configuration. This can be considered for the gateway V2.
-    *   The future version of the Mashling gateway can support service level health check in addition to the host level check. This will require a gateway feature to interact with the backend service for the target endpoint status.
+*   Auto registration by the gateway runtime binary can be enabled by augmenting the gateway configuration with Consul endpoint configuration. This can be considered for the gateway V2.
+*   The future version of the Mashling gateway can support service level health check in addition to the host level check. This will require a gateway feature to interact with the backend service for the target endpoint status.
 
   
