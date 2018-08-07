@@ -13,13 +13,13 @@ The key runtime component of Consul is an agent. An agent is the long running da
 
 [[images/151952710/151952703.png]]  
 
-*   *   Gateway deployment with Consul
+*  *Gateway deployment with Consul*
 
   
 [[images/151952710/151952707.png]]  
   
 
-*   **Gateway service registration**
+*   *Gateway service registration*
     
     Mashling CLI publish command is augmented to support consul integration in addition to the publish-to-mashery feature as follows:
     
