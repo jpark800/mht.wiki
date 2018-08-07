@@ -29,7 +29,7 @@ Develop a generic gRPC trigger and CLI tool which will accept any proto file and
 Trigger Design Approach
 -----------------------
 
-![](attachments/160558405/161875687.png)
+[[images/160558405/161875687.png]]
 
 <filename>.proto → Input file to CLI tool which will produce stub file(<filename>.pb.go) and service file(<filename>.grpcservice.go)
 
@@ -64,7 +64,7 @@ Components to Develop
     C. dispatch settings to include method name for routing.  
       
     Sample json looks like:  
-    ![](attachments/160558405/161875676.png)  
+    [[images/160558405/161875676.png]]
       
       
     
@@ -86,7 +86,7 @@ User Should Do
 
 Flow Diagram:
 
-![](attachments/160558405/160562055.png)
+[[images/160558405/160562055.png]]
 
 Addressed so far
 ================
