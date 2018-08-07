@@ -1,6 +1,3 @@
-Distributed Tracing
-=================================
-
 Distributed tracing support in a Mashling instance is achieved via two pieces:
 
 1.  The tracer embedded within the Gorilla Mux HTTP trigger.
