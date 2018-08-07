@@ -1,4 +1,5 @@
-Welcome to the Mashling wiki!
+**## Welcome to the Mashling wiki!**
+
 
 **[Consul Integration](https://github.com/jpark800/mht/wiki/Consul-Integration)**
 
