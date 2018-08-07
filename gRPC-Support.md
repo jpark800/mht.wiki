@@ -1,12 +1,3 @@
-Engineering : gRPC Support  
-
-1.  [Engineering](index.html)
-
-Engineering : gRPC Support
-==========================
-
-Created by Naresh Kumar Thota, last modified on Jul 16, 2018
-
 This document contains details about adding gRPC transport support for Mashling.
 
 Introduction
