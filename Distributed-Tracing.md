@@ -21,9 +21,8 @@ Trigger
 -------
 
 The following tracing specific configuration options are available for the Gorilla Mux HTTP trigger:
-
-| tracer | The tracer to use: noop, zipkin, appdash, or lightstep |
 |:-----------|:--------------|
+| tracer | The tracer to use: noop, zipkin, appdash, or lightstep |
 | tracerEndpoint | The url or address of the tracer (ZipKin, APPDash) |
 | tracerToken | The token for tracing access (LightStep) |
 
