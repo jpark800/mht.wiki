@@ -1,12 +1,3 @@
-Engineering : Push Notifications  
-
-1.  [Engineering](index.html)
-
-Engineering : Push Notifications
-================================
-
-Created by Ramesh Polishetti, last modified on Feb 02, 2018
-
 Requirement being considered: As a user I should be able to receive push notification on my device (Android / IOS / desktop web app) from Mashling gateway.
 
 Design thoughts
