@@ -1,11 +1,5 @@
-Engineering : Consul integration  
-
-1.  [Engineering](index.html)
-
-Engineering : Consul integration
+Consul integration
 ================================
-
-Created by Jon Park, last modified on Dec 18, 2017
 
 *   **Introduction**  
     Consul is a service discovery mechanism and tools. Mashling gateway can be integrated with Consul for a user to reap the benefits of the combination.  
