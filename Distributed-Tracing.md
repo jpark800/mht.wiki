@@ -1,11 +1,5 @@
-Engineering : Distributed Tracing  
-
-1.  [Engineering](index.html)
-
-Engineering : Distributed Tracing
+Distributed Tracing
 =================================
-
-Created by Gabe Grigorescu, last modified by Jeffrey Bozek on Sep 21, 2017
 
 Distributed tracing support in a Mashling instance is achieved via two pieces:
 
@@ -28,17 +22,9 @@ Trigger
 
 The following tracing specific configuration options are available for the Gorilla Mux HTTP trigger:
 
-tracer
-
-The tracer to use: noop, zipkin, appdash, or lightstep
-
-tracerEndpoint
-
-The url or address of the tracer (ZipKin, APPDash)
-
-tracerToken
-
-The token for tracing access (LightStep)
+| tracer | The tracer to use: noop, zipkin, appdash, or lightstep |
+| tracerEndpoint | The url or address of the tracer (ZipKin, APPDash) |
+| tracerToken | The token for tracing access (LightStep) |
 
 tracerDebug
 
