@@ -32,9 +32,9 @@ The key runtime component of Consul is an agent. An agent is the long running da
     -f => mashling gateway json file to register the services for. The following mapping occurs during registration:
     
 
-    Consul service definition fields | Mashling json fields
+Consul service definition fields | Mashling json fields
 :-----------|:--------------     
-    Name |     trigger's name
+Name | trigger's name
     Tags |     empty
     Address |    gateway hostip
     Port |     trigger's port
