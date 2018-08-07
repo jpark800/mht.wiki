@@ -25,26 +25,17 @@ The following tracing specific configuration options are available for the Goril
 Key | Description
 :-----------|:--------------
 tracer | The tracer to use: noop, zipkin, appdash, or lightstep 
-| tracerEndpoint | The url or address of the tracer (ZipKin, APPDash) |
-| tracerToken | The token for tracing access (LightStep) |
-
-tracerDebug
-
-Debug mode for the tracer (ZipKin)
-
-tracerSameSpan
-
-Put client side and server side annotations in same span (ZipKin)
-
-tracerID128Bit
-
-Use 128 bit ids (ZipKin)
+tracerEndpoint | The url or address of the tracer (ZipKin, APPDash)
+tracerToken | The token for tracing access (LightStep)
+tracerDebug | Debug mode for the tracer (ZipKin)
+tracerSameSpan | Put client side and server side annotations in same span (ZipKin)
+tracerID128Bit | Use 128 bit ids (ZipKin)
 
 The tracing related output of the trigger (that allows a user to propagate context for instance) is:
 
-tracing
-
-Tracing context
+Key | Description
+:-----------|:--------------
+tracing | Tracing context
 
 More details on the trigger can be found here: [https://github.com/TIBCOSoftware/mashling/tree/master/ext/flogo/trigger/gorillamuxtrigger](https://github.com/TIBCOSoftware/mashling/tree/master/ext/flogo/trigger/gorillamuxtrigger)
 
@@ -56,34 +47,17 @@ A new tracing activity has been added. It can be used in any Flogo flow but does
 Key inputs and outputs are:
 
 Inputs
-
-Key
-
-Description
-
-tracing
-
-The tracing context to span off of
-
-span
-
-The current span to close
+Key | Description
+:-----------|:--------------
+tracing | The tracing context to span off of
+span | The current span to close
 
 Outputs
+Key | Description
+:-----------|:--------------
+tracing | The tracing context to forward
+span | The current span to forward
 
-Key
-
-Description
-
-tracing
-
-The tracing context to forward
-
-span
-
-The current span to forward
-
-  
 
 More details and up-to-date examples can be found here: [https://github.com/TIBCOSoftware/mashling/tree/master/ext/flogo/activity/tracer](https://github.com/TIBCOSoftware/mashling/tree/master/ext/flogo/activity/tracer)
 
@@ -92,9 +66,9 @@ REST Activity
 
 Native tracing support has been added to the default REST activity in Mashling as well. This primarily involves auto ingesting and processing the tracing details if the following tracing context is provided to the activity:
 
-tracing
-
-The tracing context to forward
+Key | Description
+:-----------|:--------------
+tracing | The tracing context to forward
 
 More details and up-to-date examples can be found here: [https://github.com/TIBCOSoftware/mashling/tree/master/ext/flogo/activity/rest](https://github.com/TIBCOSoftware/mashling/tree/master/ext/flogo/activity/rest)
 
