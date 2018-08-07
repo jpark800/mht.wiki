@@ -35,9 +35,9 @@ The key runtime component of Consul is an agent. An agent is the long running da
 Consul service definition fields | Mashling json fields
 :-----------|:--------------     
 Name | trigger's name
-    Tags |     empty
-    Address |    gateway hostip
-    Port |     trigger's port
+Tags |     empty
+Address |    gateway hostip
+Port |     trigger's port
     
 
 *   **Gateway Health check registration**
