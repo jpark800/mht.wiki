@@ -31,25 +31,13 @@ The key runtime component of Consul is an agent. An agent is the long running da
     -d => consul's service definition folder. The Consul agent's sevice definition is described at [https://www.consul.io/docs/agent/services.html](https://www.consul.io/docs/agent/services.html). For a dynamic update of Consul agent, SIGHUP signal by invoking "kill -HUP <consul agent pid> on the command line after the service definition folder is updated. -t and -d options are mutually exclusive.  
     -f => mashling gateway json file to register the services for. The following mapping occurs during registration:
     
-    Consul service definition fields
-    
-    Mashling json fields
-    
-    Name
-    
-    trigger's name
-    
-    Tags
-    
-    empty
-    
-    Address
-    
-    gateway hostip
-    
-    Port
-    
-    trigger's port
+
+    Consul service definition fields | Mashling json fields
+:-----------|:--------------     
+    Name |     trigger's name
+    Tags |     empty
+    Address |    gateway hostip
+    Port |     trigger's port
     
 
 *   **Gateway Health check registration**
