@@ -19,7 +19,7 @@ The key runtime component of Consul is an agent. An agent is the long running da
 [[images/151952710/151952707.png]]  
   
 
-*   *Gateway service registration*
+**Gateway service registration**
     
     Mashling CLI publish command is augmented to support consul integration in addition to the publish-to-mashery feature as follows:
     
@@ -41,7 +41,7 @@ Address |    gateway hostip
 Port |     trigger's port
     
 
-*   **Gateway Health check registration**
+**Gateway Health check registration**
     
     Host level health check is added/removed when mashling consul CLI command is executed. Consul agent's health check definition at host level is described at [https://www.consul.io/intro/getting-started/checks.html](https://www.consul.io/intro/getting-started/checks.html). The endpoint /v1/agent/check/register is invoked with the following definition:
     
@@ -51,7 +51,7 @@ Name | ping
 script | ping -c1 google.com >/dev/null
 interval | 30s
     
-*   **Other design considerations**  
+**Other design considerations**  
       
     *   Auto registration by the gateway runtime binary can be enabled by augmenting the gateway configuration with Consul endpoint configuration. This can be considered for the gateway V2.
     *   The future version of the Mashling gateway can support service level health check in addition to the host level check. This will require a gateway feature to interact with the backend service for the target endpoint status.
