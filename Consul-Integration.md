@@ -26,10 +26,15 @@ Mashling CLI publish command is augmented to support consul integration in addit
 mashling publish -a -consul <address:port> -s <token> -d <folder> -f <gateway_json>
     
 -a => registers the mashling services to Consul.  
+
 -r => removes the mashling services from Consul  
+
 -consul => consul agent's http address and port. The Consul agent's endpoint for this is described at [https://www.consul.io/api/agent/service.html](https://www.consul.io/api/agent/service.html). -consul and -portal of the mashling CLI publish command are mutually exclusive. When -consul is present, the rest of the command line options are used for the consul integration, not for publish-to-mashery. When -portal is present, the existing publish-to-mashery options are to be honored as is.  
+
 -s => security token required to invoke consul's http api endpoint. The token is used to set the header "X-consul-Token: <token>" when invoking consul's service registration endpoint, /v1/agent/services/register. When -portal option is present, -s is treated as the api secret key for the existing publish-to-portal command.  
+
 -d => consul's service definition folder. The Consul agent's sevice definition is described at [https://www.consul.io/docs/agent/services.html](https://www.consul.io/docs/agent/services.html). For a dynamic update of Consul agent, SIGHUP signal by invoking "kill -HUP <consul agent pid> on the command line after the service definition folder is updated. -t and -d options are mutually exclusive.  
+
 -f => mashling gateway json file to register the services for. The following mapping occurs during registration:
     
 
