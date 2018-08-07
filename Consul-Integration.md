@@ -1,8 +1,8 @@
-*   **Introduction**  
+**Introduction**  
     Consul is a service discovery mechanism and tools. Mashling gateway can be integrated with Consul for a user to reap the benefits of the combination.  
       
     
-*   **Architecture**
+**Architecture**
 
 The key runtime component of Consul is an agent. An agent is the long running daemon on every member of the Consul cluster. It is started by running `consul agent`. The agent is able to run in either _client_ or _server_ mode. Client is a lighter weight agent that is stateless. Server provides data service and communicates across WAN. A service provider interacts with an agent to register/deregister service/check. Consul handles availability and consistency of the services catalog and status. Mashling gateway is a service provider which will integrate with a Consul agent to register an API or event channel as a service. In the current version, Mashling gateway will register a health check at the gateway host level.
 
