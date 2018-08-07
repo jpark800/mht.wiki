@@ -47,12 +47,14 @@ A new tracing activity has been added. It can be used in any Flogo flow but does
 Key inputs and outputs are:
 
 Inputs
+
 Key | Description
 :-----------|:--------------
 tracing | The tracing context to span off of
 span | The current span to close
 
 Outputs
+
 Key | Description
 :-----------|:--------------
 tracing | The tracing context to forward
